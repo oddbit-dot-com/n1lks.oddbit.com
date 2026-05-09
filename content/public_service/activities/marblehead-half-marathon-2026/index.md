@@ -5,7 +5,7 @@ date: 2026-04-12
 tags: activity
 ---
 
-Today was a lovely day for a race, with lots of sun and highs near 60°F. I started a [checkpoint 1](https://www.google.com/maps/search/?api=1&query=42.491789%2C%20-70.847104), but since we didn't have full coverage for the race I relocated to [checkpoint 5](https://www.google.com/maps/search/?api=1&query=Memorial%20Dr%20%26%20Fort%20Ave%2C%20Salem%2C%20MA) after the lead runner passed by for the second time.
+Today was a lovely day for a race, with lots of sun and highs near 60°F. I started at [checkpoint 1](https://www.google.com/maps/search/?api=1&query=42.491789%2C%20-70.847104), but since we didn't have full coverage for the race I relocated to [checkpoint 5](https://www.google.com/maps/search/?api=1&query=Memorial%20Dr%20%26%20Fort%20Ave%2C%20Salem%2C%20MA) after the lead runner passed by for the second time.
 
 ---
 
