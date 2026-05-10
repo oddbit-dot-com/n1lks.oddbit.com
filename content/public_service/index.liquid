@@ -1,0 +1,40 @@
+---
+title: Public service
+tags: page
+pagination:
+  data: collections.activity
+  size: 5
+  reverse: true
+weight: 2
+---
+
+<div class="activity-intro">
+<p>I enjoy engaging in amateur radio public service activities throughout the
+year. The bulk of my work is with the Cape Ann Amateur Radio Association
+(CAARA), which runs runner safety nets for half marathons March through
+December (and where I help coordinate volunteer staffing). I also participate
+in other events as they become available, including the Boston Marathon, Head
+of the Charles, and others.</p>
+
+<p>This is a record of my public service activities.</p>
+</div>
+
+{% assign future_posts = collections.activity | post_is_future | sort: 'date' %}
+
+{% for post in pagination.items %}
+
+  <h3><a href="{{ post.url }}">{{ post.data.title }} - {{ post.date | date: "%Y-%m-%d" }}</a></h3>
+
+{{ post.data.page.excerpt | renderTemplate | markdown }}
+{% endfor %}
+
+{% if pagination.href.previous or pagination.href.next %}
+<nav class="pagination-nav" aria-label="Announcements pagination">
+  {% if pagination.href.previous %}
+  <a class="pagination-newer" href="{{ pagination.href.previous }}">&laquo; Newer</a>
+  {% endif %}
+  {% if pagination.href.next %}
+  <a class="pagination-older" href="{{ pagination.href.next }}">Older &raquo;</a>
+  {% endif %}
+</nav>
+{% endif %}

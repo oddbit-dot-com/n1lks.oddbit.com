@@ -35,3 +35,22 @@
 	padding-left: 1ex;
 	padding-right: 1ex;
 }
+
+.activity-intro {
+	border-bottom: thin solid black;
+}
+
+/* =============================================================================
+   PAGINATION
+   ============================================================================= */
+
+.pagination-nav {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 2rem;
+	padding-top: 1rem;
+}
+
+.pagination-nav .pagination-older {
+	margin-left: auto;
+}
